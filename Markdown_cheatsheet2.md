@@ -36,8 +36,3 @@ print("Hello World")
 | ------- | :------------: | ----------- |
 | virginca|  4.4 | 5.3 |
 
-/// This is a Markdown comment for documentation.
-
-([comment]:# This is a comment).
-
-~~asas~~
